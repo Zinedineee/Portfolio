@@ -679,7 +679,7 @@ body::before {
     transition: all 0.4s ease;
 }
 .comsquare h3 {
-    font-size: 2rem;
+    font-size: 1.6rem;
     margin-bottom: 2rem;
     color: #ffffff;
     text-align: center;
@@ -687,7 +687,8 @@ body::before {
 
 }
 .comsquare h4 {
-    font-size: 1.3rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
     color: #ffffff;
     text-align: center;
     font-family: 'Orbitron', sans-serif;
@@ -704,20 +705,28 @@ body::before {
     align-items: center;
     width: 95%;
 }
+.comsquare img {
+    display: block;
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 1.5rem;
+}
 .competences-container {
     display: flex;
     gap: 1.5rem; /* Réduit le gap */
     justify-content: center;
-    flex-wrap: nowrap; /* Empêche le retour à la ligne */
+    flex-wrap: wrap; /* 4 cartes par ligne */
     margin-top: 3rem;
 }
 .comsquare {
-    width: 400px;
-    height: 550px;
+    width: 260px; /* 4 x 260px + 3 espaces tiennent dans la section */
+    max-width: 100%;
+    min-height: 460px;
     background: rgba(0, 0, 0, 1);
     backdrop-filter: blur(1px);
     border: 1px solid rgba(255, 255, 255, 0.9);
-    padding: 3rem;
+    padding: 2rem 1.25rem;
     transition: all 0.8s ease;
     position: relative;
     overflow: hidden; 
